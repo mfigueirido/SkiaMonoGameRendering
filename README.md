@@ -1,3 +1,6 @@
+**NOTE:** This repository is no longer maintained. A new, actively developed version that supports more engines and backends is available here:
+https://github.com/vchelaru/SkiaGameRendering
+
 # Skia-MonoGame Rendering
 
 This library allows a MonoGame application to use SkiaSharp's GPU rendering without interfering with regular MonoGame rendering.
